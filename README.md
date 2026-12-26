@@ -1,98 +1,70 @@
-````html
+<!-- ================= HERO SECTION ================= -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B2F,100:00FF41&height=190&section=header&text=ABDUR%20RAKHMAN&fontSize=48&fontColor=00FF41&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%7C%20DATA%20ENTHUSIAST&descSize=13&descAlignY=62" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:050505,50:064e3b,100:00ff88&text=ABDUR%20RAKHMAN&fontColor=ffffff&fontSize=55&fontAlignY=45&animation=fadeIn&stroke=00ff88&strokeWidth=1" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=550&lines=Hello%2C+World!+I'm+Abdur+Rakhman.;I+build+things+with+code.;I+turn+data+into+insights.;Always+learning.+Always+building." />
+<a href="https://github.com/abdurrkhmn">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=800&color=00FF88&center=true&vCenter=true&width=600&lines=Software+Developer+%2F+Data+Enthusiast;Python+%7C+Backend+%7C+Data+Analytics;Economics+%2B+Technology+%2B+Innovation;Turning+Ideas+Into+Digital+Solutions." />
+</a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00FF41?style=flat-square&logo=googlechrome&logoColor=black)](https://abdurrakhman.my.id/)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/abdurrkhmn)
+<a href="https://abdurrakhman.my.id/">
+<img src="https://img.shields.io/badge/🌐_PORTFOLIO-00FF88?style=for-the-badge&logoColor=black" />
+</a>
+<a href="https://github.com/abdurrkhmn?tab=repositories">
+<img src="https://img.shields.io/badge/💻_PROJECTS-111111?style=for-the-badge&logo=github&logoColor=00FF88" />
+</a>
+<a href="https://github.com/abdurrkhmn?tab=stars">
+<img src="https://img.shields.io/badge/⭐_MY_STARS-111111?style=for-the-badge&logo=github&logoColor=00FF88" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=abdurrkhmn&style=flat-square&color=00ff88&label=PROFILE+VISITORS" />
 
 </div>
 
-```bash
-┌──(abdurrkhmn㉿github)-[~]
-└─$ cat about-me.txt
+---
 
-> Name       : Abdur Rakhman
-> Alias      : abdurrkhmn
-> Role       : Developer & Data Enthusiast
-> Mindset    : A long life learner
-> Focus      : Software Engineering, Data & Research
-> Status     : Always exploring new possibilities
+<!-- ================= NAVIGATION ================= -->
 
-````
+<div align="center">
 
-## `01 / ABOUT ME`
+### ◈ NAVIGATION
 
-I'm a lifelong learner passionate about technology, software development, and data.
+[ `ABOUT` ](#-about-me)　•　[ `ARSENAL` ](#-tech-arsenal)　•　[ `PROJECTS` ](#-featured-projects)　•　[ `EXPERIENCE` ](#-experience)　•　[ `STATS` ](#-github-analytics)　•　[ `CONNECT` ](#-connect)
 
-I enjoy exploring how technology can solve real-world problems — from building applications and backend systems to analyzing data and discovering meaningful insights.
+</div>
 
-My interests live at the intersection of:
+---
 
-- Software Engineering
-- Backend Development & APIs
+<!-- ================= ABOUT ================= -->
+
+## ◈ ABOUT ME
+
+<table>
+<tr>
+<td width="65%" valign="top">
+
+### Hello, World! 👋
+
+I'm **Abdur Rakhman**, a lifelong learner passionate about software engineering, data analytics, and technology.
+
+My background combines Economics, software development, quantitative research, and international collaboration.
+
+I enjoy building applications, exploring data, automating workflows, and solving real-world problems through technology.
+
+**My interests:**
+
+- Software & Backend Engineering
+- Python Development & Automation
 - Data Analytics & Quantitative Research
 - Economics & Digital Transformation
+- Technology & Public Policy
 
-**My philosophy:** Learn continuously. Build intelligently. Create meaningful impact.
+</td>
+<td width="35%" align="center" valign="middle">
 
-## `02 / TECH ARSENAL`
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdurrkhmn&layout=donut-vertical&theme=transparent&hide_border=true&title_color=00ff88&text_color=c9d1d9&langs_count=5" width="100%" />
 
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=python,js,dart,flutter,r,java,html,css,mysql,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,js,dart,flutter,r,java,html,css,mysql,git,github,vscode\&theme=dark)" />
-
-\</div>
-
-## `03 / FEATURED PROJECTS`
-
-| Project                                                                                | Description                   | Tech       |
-| :------------------------------------------------------------------------------------- | :---------------------------- | :--------- |
-| [Bookshelf-API](https://github.com/abdurrkhmn/Bookshelf-API)                           | Bookshelf API project         | JavaScript |
-| [Notes App Backend](https://github.com/abdurrkhmn/notes-app-back-end)                  | Backend for notes application | JavaScript |
-| [FlutterApps](https://github.com/abdurrkhmn/FlutterApps)                               | Flutter learning projects     | Dart       |
-| [Recipe](https://github.com/abdurrkhmn/Recipe)                                         | Recipe application project    | JavaScript |
-| [Quantitative Methods](https://github.com/abdurrkhmn/Quantitative-Methods-of-Business) | Quantitative business methods | R          |
-| [Sentiment Analysis](https://github.com/abdurrkhmn/Sentiment-Analysis)                 | Sentiment analysis project    | Jupyter    |
-
-## `04 / GITHUB ANALYTICS`
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=abdurrkhmn&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=abdurrkhmn\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=00FF41\&icon_color=00FF41\&text_color=C9D1D9)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=abdurrkhmn&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=abdurrkhmn\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=00FF41\&text_color=C9D1D9)" />
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=abdurrkhmn&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41](https://streak-stats.demolab.com?user=abdurrkhmn\&theme=dark\&hide_border=true\&background=0D1117\&ring=00FF41\&fire=00FF41\&currStreakLabel=00FF41)" />
-
-\</div>
-
-## `05 / CONNECT`
-
-\<div align="center">
-
-**Have an idea? Let's build something together.**
-
-
-
-\<br/>
-
-```text
-[ SYSTEM ONLINE ]
-
-Think  > Code > Create > Innovate
-
-No limits. Just possibilities.
-
-root@abdurrkhmn:~$ exit
-
-Connection closed.
-```
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B2F,100:000000&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00FF41,50:003B2F,100:000000\&height=100\&section=footer)" />
-
-\</div> \`\`\`
+</
