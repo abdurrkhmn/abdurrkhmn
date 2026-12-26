@@ -1,10 +1,11 @@
 <div align="center">
 
+<!-- HEADER STABIL -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:000000,50:001a0d,100:00ff41&text=ABDUR%20RAKHMAN&fontColor=ffffff&fontSize=45&fontAlignY=45" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=500&height=30&lines=White+Hat+%7C+Data+Engineer+%7C+Python+Operator" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=550&height=30&lines=Software+%26+Data+Engineer;Python+%7C+Backend+%7C+Data+Analytics;Economist+%7C+KFU+Russia+Alumni" />
 
 <br/><br/>
 
@@ -41,15 +42,15 @@
 ## ◈ TERMINAL BOOT
 
 ```bash
-┌──(root㉿abdurrkhmn)-[~]
+┌──(abdurrahman㉿abdurrkhmn)-[~]
 └─$ ./profile.sh
 
-[+] Initializing secure shell...
-[+] Loading Python modules.............. [OK]
-[+] Mounting SQL databases.............. [OK]
-[+] Connecting to data pipelines........ [OK]
-[+] Verifying ethical protocols......... [OK]
-[+] Access granted. Welcome, operator.
+[+] Initializing profile environment...
+[+] Loading Python & SQL modules........ [OK]
+[+] Mounting analytics pipelines........ [OK]
+[+] Connecting to research databases.... [OK]
+[+] Verifying data workflows............ [OK]
+[+] Access granted. Welcome.
 ```
 
 ---
@@ -57,32 +58,33 @@
 ## ◈ ABOUT
 
 ```yaml
-Name        : Abdur Rakhman
+Name        : Abdurrahman
 Username    : abdurrkhmn
 Role        : Software & Data Engineer
-Mode        : White Hat / Ethical Researcher
+Focus       : Python & Backend Developer
 Education   : B.Sc. Economics — Kazan Federal University
 Scholarship : Russian Government Scholarship
+Location    : Lombardy 🇮🇹 • South Kalimantan 🇮🇩
+Languages   : ID • EN • RU • IT
 Mindset     : Lifelong Learner
-Focus       : Privacy-aware risk & data workflows
-Status      : Always Learning
+Status      : Open to Opportunities
 ```
 
-I'm a lifelong learner passionate about **software engineering, data analytics, and ethical technology**. I build applications, automate workflows, analyze data, and explore how technology can solve real-world problems — with a security-first and privacy-aware mindset.
+Economics graduate who completed state-recognized IT retraining programs and funded technical fellowships alongside degree studies in Russia — building skills in **software engineering, Python/SQL analytics, and digital policy**.
 
 **Core interests:**
-- 🛡️ Privacy-aware risk & data workflows
-- 🐍 Python & SQL automation
-- 📊 Econometrics (Stata, R, Matlab)
-- 🌐 Digital economy & public policy
-- 🔐 Ethical hacking & security research mindset
+- Software & Backend Engineering
+- Python & SQL Automation
+- Econometrics (Stata, R, Matlab)
+- Digital Economy & Public Policy
+- Privacy-aware risk & data workflows
 
 ---
 
 ## ◈ ARSENAL
 
 ```bash
-root@abdurrkhmn:~# ls ./skills
+abdurrahman@abdurrkhmn:~# ls ./skills
 
 [PROGRAMMING]
 Python | JavaScript | Java | Dart | R | SQL
@@ -120,8 +122,8 @@ Econometrics | Data Analytics | Quantitative Methods
 ## ◈ PROJECTS
 
 ```bash
-root@abdurrkhmn:~# cd projects
-root@abdurrkhmn:~/projects# ls -la
+abdurrahman@abdurrkhmn:~# cd projects
+abdurrahman@abdurrkhmn:~/projects# ls -la
 
 drwxr-xr-x  Bookshelf-API
 drwxr-xr-x  notes-app-back-end
@@ -145,38 +147,37 @@ drwxr-xr-x  Sentiment-Analysis
 ## ◈ EXPERIENCE LOGS
 
 <details>
-<summary><b>🛡️ BREIG Property Development — Data Analyst & Assistant Manager (2023–2025)</b></summary>
+<summary><b>📊 BREIG Property Development — Data Analyst & Assistant Manager (2023–2025)</b></summary>
 
-- Automated business & data workflows with Python
-- Financial and operational analytics
-- Business process optimization
+- Managed logistics, financial tracking, and administrative operations
+- Automated business processes & data workflows using Python
+- Analyzed complex operational and financial data for strategic decisions
 
 </details>
 
 <details>
 <summary><b>💻 Innopolis University — IT Project Experience (2022–2023)</b></summary>
 
-- Database design & management
-- Flutter application development
-- Agile IT project implementation
+- Database design, structure, programming, and management
+- Developed IT products using Flutter Framework & agile project management
+- Applied business, economic, legal, and social frameworks to technology
 
 </details>
 
 <details>
-<summary><b>📊 Digital Talent Scholarship — Big Data & Analytics (2021–2023)</b></summary>
+<summary><b>🎓 Digital Talent Scholarship — Big Data & Analytics (2021–2023)</b></summary>
 
-- Python and Java programming
-- Data analytics & storytelling
-- Data engineering fundamentals
+- Ministry of Communication and Information Technology RI
+- Python (basic to intermediate), Java Programming, Data Analysis
+- Storytelling with Data & Data Engineering fundamentals
 
 </details>
 
 <details>
 <summary><b>🌍 Asosiasi Pelajar Banua Internasional — Founder (2020–Present)</b></summary>
 
-- International student collaboration
-- Community development
-- Cross-border networking & webinars
+- Founded and led a global non-political student organization
+- Cross-country mentoring, international webinars, and digital outreach
 
 </details>
 
@@ -185,27 +186,29 @@ drwxr-xr-x  Sentiment-Analysis
 ## ◈ RESEARCH
 
 ```bash
-root@abdurrkhmn:~# cat education.txt
+abdurrahman@abdurrkhmn:~# cat education.txt
 
-University : Kazan Federal University
+University : Kazan Federal University (KFU)
 Degree     : Bachelor of Economics
-Location   : Kazan, Russia
+Location   : Kazan, Republic of Tatarstan, Russia
 Period     : 2019 - 2023
 
 Scholarship:
-[+] Russian Government Scholarship
+[+] Russian Government Scholarship (2018–2023)
 
 Thesis:
 State Regulation of the Software Market
 in the Context of Import Substitution
-Between Russia and Indonesia.
+Between Russia and Indonesia
+(Advised by Assoc. Prof. Svechnikov K.L.)
 ```
 
 **Selected Publications**
 
-- ⚖️ *The Relationship of Ethics and Interests: A Philosophical Study of Political Law and Economics* (2025)
-- 🏛️ *The Relations of Politics, Law, and Economics in a Social Philosophy Perspective* (2025)
-- 📘 *Indonesia Emas Berkelanjutan 2045* (2021)
+- ⚖️ *The Relationship of Ethics and Interests: A Philosophical Study of Political Law and Economics* (2025, Dame Journal of Law)
+- 🏛️ *The Relations of Politics, Law, and Economics in a Social Philosophy Perspective* (2025, SALAM Journal)
+- 📘 *Indonesia Emas Berkelanjutan 2045* (2021, PPI Dunia / LIPI-BRIN recognized)
+- 🇷🇺 *Политика Уполномоченного По Правам Человека На Государственной Службе В Республике Татарстан, Россия* (2021, Jurnal Cita Hukum)
 
 <div align="center">
 
@@ -238,11 +241,11 @@ Between Russia and Indonesia.
 ## ◈ CONNECT
 
 ```bash
-root@abdurrkhmn:~# ping collaboration
+abdurrahman@abdurrkhmn:~# ping collaboration
 
+[+] Open for Data Analytics, Research & IT Collaborations
 [+] Looking for interesting projects...
 [+] Ready for collaboration...
-[+] Waiting for new opportunities...
 ```
 
 <div align="center">
@@ -266,7 +269,7 @@ root@abdurrkhmn:~# ping collaboration
 ║                                          ║
 ║       NEVER STOP EXPLORING.              ║
 ║                                          ║
-║   [ SYSTEM STATUS: ALWAYS ONLINE ]       ║
+║   [ STATUS: OPEN TO OPPORTUNITIES ]      ║
 ║                                          ║
 ╚══════════════════════════════════════════╝
 ```
