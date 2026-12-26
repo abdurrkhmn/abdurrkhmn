@@ -1,13 +1,10 @@
 <div align="center">
 
-<!-- HEADER STABIL -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:000000,50:001a0d,100:00ff41&text=ABDUR%20RAKHMAN&fontColor=ffffff&fontSize=48&fontAlignY=40&animation=fadeIn&stroke=00ff41&strokeWidth=1&desc=WHITE%20HAT%20%7C%20SOFTWARE%20%26%20DATA%20ENGINEER&descAlignY=65&descSize=14" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:000000,50:001a0d,100:00ff41&text=ABDUR%20RAKHMAN&fontColor=ffffff&fontSize=45&fontAlignY=45" />
 
 <br/>
 
-<a href="https://github.com/abdurrkhmn">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2200&pause=700&color=00FF41&center=true&vCenter=true&width=650&height=35&lines=%3E+Initializing+secure+shell...;%3E+Access+granted.+Welcome%2C+operator.;%3E+White+Hat+%7C+Data+Engineer+%7C+Python+Operator;%3E+Privacy-aware+risk+%26+data+workflows;%3E+Ethical+by+design.+Curious+by+default." />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=500&height=30&lines=White+Hat+%7C+Data+Engineer+%7C+Python+Operator" />
 
 <br/><br/>
 
