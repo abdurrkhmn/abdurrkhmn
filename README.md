@@ -1,14 +1,15 @@
-<!-- ================= HERO ================= -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:000000,35:001a0d,70:003d1f,100:00ff41&text=ABDUR%20RAKHMAN&fontColor=ffffff&fontSize=54&fontAlignY=42&animation=fadeIn&stroke=00ff41&strokeWidth=2&desc=WHITE%20HAT%20%7C%20SOFTWARE%20%26%20DATA%20ENGINEER&descAlignY=64&descSize=15&descColor=00ff41" />
-
-<a href="https://github.com/abdurrkhmn">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2000&pause=500&color=00FF41&center=true&vCenter=true&width=750&lines=%3E+Initializing+secure+shell...;%3E+Access+granted.+Welcome%2C+operator.;%3E+White+Hat+%7C+Data+Engineer+%7C+Python+Operator;%3E+Privacy-aware+risk+%26+data+workflows;%3E+Ethical+by+design.+Curious+by+default.;%3E+System+status%3A+ALWAYS+ONLINE." />
-</a>
+<!-- HEADER STABIL -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:000000,50:001a0d,100:00ff41&text=ABDUR%20RAKHMAN&fontColor=ffffff&fontSize=48&fontAlignY=40&animation=fadeIn&stroke=00ff41&strokeWidth=1&desc=WHITE%20HAT%20%7C%20SOFTWARE%20%26%20DATA%20ENGINEER&descAlignY=65&descSize=14" />
 
 <br/>
+
+<a href="https://github.com/abdurrkhmn">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2200&pause=700&color=00FF41&center=true&vCenter=true&width=650&height=35&lines=%3E+Initializing+secure+shell...;%3E+Access+granted.+Welcome%2C+operator.;%3E+White+Hat+%7C+Data+Engineer+%7C+Python+Operator;%3E+Privacy-aware+risk+%26+data+workflows;%3E+Ethical+by+design.+Curious+by+default." />
+</a>
+
+<br/><br/>
 
 <a href="https://abdurrakhman.my.id/">
 <img src="https://img.shields.io/badge/🌐_PORTFOLIO-00FF41?style=for-the-badge&logoColor=black" />
@@ -19,22 +20,26 @@
 <a href="https://github.com/abdurrkhmn?tab=stars">
 <img src="https://img.shields.io/badge/⭐_STARS-0d1117?style=for-the-badge&logoColor=00FF41" />
 </a>
-<a href="#-connect">
-<img src="https://img.shields.io/badge/📡_PING_ME-0d1117?style=for-the-badge&logoColor=00FF41" />
-</a>
 
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=abdurrkhmn&style=flat-square&color=00ff41&label=VISITORS" />
 <img src="https://img.shields.io/github/followers/abdurrkhmn?label=FOLLOWERS&style=flat-square&color=00ff41" />
 <img src="https://img.shields.io/github/stars/abdurrkhmn?label=STARS&style=flat-square&color=00ff41" />
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00ff41?style=flat-square&logo=statuspage&logoColor=black" />
 
 </div>
 
 ---
 
-<!-- ================= TERMINAL BOOT ================= -->
+<div align="center">
+
+### ◈ NAVIGATION
+
+[ `ABOUT` ](#-about)　•　[ `ARSENAL` ](#-arsenal)　•　[ `PROJECTS` ](#-projects)　•　[ `LOGS` ](#-experience-logs)　•　[ `RESEARCH` ](#-research)　•　[ `STATS` ](#-stats)　•　[ `CONNECT` ](#-connect)
+
+</div>
+
+---
 
 ## ◈ TERMINAL BOOT
 
@@ -50,32 +55,7 @@
 [+] Access granted. Welcome, operator.
 ```
 
-```text
-    _    ____  ____  _   _ ____  
-   / \  | __ )|  _ \| | | |  _ \ 
-  / _ \ |  _ \| | | | | | | |_) |
- / ___ \| |_) | |_| | |_| |  _ <
-/_/   \_\____/|____/ \___/|_| \_\
-
-       ABDUR RAKHMAN
-   WHITE HAT · SOFTWARE & DATA ENGINEER
-```
-
 ---
-
-<!-- ================= NAV ================= -->
-
-<div align="center">
-
-### ◈ NAVIGATION
-
-[ `ABOUT` ](#-about)　•　[ `ARSENAL` ](#-arsenal)　•　[ `PROJECTS` ](#-projects)　•　[ `LOGS` ](#-experience-logs)　•　[ `RESEARCH` ](#-research)　•　[ `STATS` ](#-stats)　•　[ `CONNECT` ](#-connect)
-
-</div>
-
----
-
-<!-- ================= ABOUT ================= -->
 
 ## ◈ ABOUT
 
@@ -101,8 +81,6 @@ I'm a lifelong learner passionate about **software engineering, data analytics, 
 - 🔐 Ethical hacking & security research mindset
 
 ---
-
-<!-- ================= ARSENAL ================= -->
 
 ## ◈ ARSENAL
 
@@ -142,8 +120,6 @@ Econometrics | Data Analytics | Quantitative Methods
 
 ---
 
-<!-- ================= PROJECTS ================= -->
-
 ## ◈ PROJECTS
 
 ```bash
@@ -168,8 +144,6 @@ drwxr-xr-x  Sentiment-Analysis
 | 💬 Sentiment Analysis | Jupyter | [Explore](https://github.com/abdurrkhmn/Sentiment-Analysis) |
 
 ---
-
-<!-- ================= EXPERIENCE LOGS ================= -->
 
 ## ◈ EXPERIENCE LOGS
 
@@ -211,8 +185,6 @@ drwxr-xr-x  Sentiment-Analysis
 
 ---
 
-<!-- ================= RESEARCH ================= -->
-
 ## ◈ RESEARCH
 
 ```bash
@@ -246,8 +218,6 @@ Between Russia and Indonesia.
 
 ---
 
-<!-- ================= STATS ================= -->
-
 ## ◈ STATS
 
 <div align="center">
@@ -262,17 +232,11 @@ Between Russia and Indonesia.
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=abdurrkhmn&theme=matrix&no-frame=true&no-bg=true&margin-w=4&row=1" width="90%" />
-
-<br/><br/>
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdurrkhmn&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="95%" />
 
 </div>
 
 ---
-
-<!-- ================= CONNECT ================= -->
 
 ## ◈ CONNECT
 
@@ -312,6 +276,6 @@ root@abdurrkhmn:~# ping collaboration
 
 **`[ END OF TRANSMISSION ]`**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:000000,50:001a0d,100:00ff41&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:000000,50:001a0d,100:00ff41&section=footer" width="100%" />
 
 </div>
