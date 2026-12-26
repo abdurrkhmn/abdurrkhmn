@@ -1,11 +1,10 @@
 <div align="center">
 
-<!-- HEADER STABIL -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:000000,50:001a0d,100:00ff41&text=ABDUR%20RAKHMAN&fontColor=ffffff&fontSize=45&fontAlignY=45" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=550&height=30&lines=Software+%26+Data+Engineer;Python+%7C+Backend+%7C+Data+Analytics;Economist+%7C+KFU+Russia+Alumni" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=550&height=30&lines=Software+%26+Data+Engineer;Python+%7C+Backend+%7C+Data+Analytics;Privacy-aware+data+workflows" />
 
 <br/><br/>
 
@@ -43,14 +42,14 @@
 
 ```bash
 ┌──(abdurrahman㉿abdurrkhmn)-[~]
-└─$ ./profile.sh
+└─$ ./profile.sh --privacy-mode
 
 [+] Initializing profile environment...
 [+] Loading Python & SQL modules........ [OK]
 [+] Mounting analytics pipelines........ [OK]
-[+] Connecting to research databases.... [OK]
-[+] Verifying data workflows............ [OK]
-[+] Access granted. Welcome.
+[+] Sanitizing public fields............ [OK]
+[+] Sensitive fields withheld........... [OK]
+[+] Access granted.
 ```
 
 ---
@@ -62,22 +61,24 @@ Name        : Abdurrahman
 Username    : abdurrkhmn
 Role        : Software & Data Engineer
 Focus       : Python & Backend Developer
-Education   : B.Sc. Economics — Kazan Federal University
-Scholarship : Russian Government Scholarship
-Location    : Lombardy 🇮🇹 • South Kalimantan 🇮🇩
+Location    : Southern Europe • Southeast Asia
 Languages   : ID • EN • RU • IT
 Mindset     : Lifelong Learner
 Status      : Open to Opportunities
+Privacy     : Public profile only — sensitive fields withheld
+Access      : Least privilege · Data minimization · No PII exposed
 ```
 
-Economics graduate who completed state-recognized IT retraining programs and funded technical fellowships alongside degree studies in Russia — building skills in **software engineering, Python/SQL analytics, and digital policy**.
+Software & Data Engineer focused on **Python, backend development, data analytics, and privacy-aware workflows**.
 
 **Core interests:**
 - Software & Backend Engineering
 - Python & SQL Automation
-- Econometrics (Stata, R, Matlab)
+- Data Analytics & Quantitative Methods
 - Digital Economy & Public Policy
 - Privacy-aware risk & data workflows
+
+> 🔐 **Privacy notice:** Personal contact details, affiliations, and precise location are not exposed publicly. For genuine collaboration, please reach out via the contact form on [abdurrakhman.my.id](https://abdurrakhman.my.id/).
 
 ---
 
@@ -147,7 +148,7 @@ drwxr-xr-x  Sentiment-Analysis
 ## ◈ EXPERIENCE LOGS
 
 <details>
-<summary><b>📊 BREIG Property Development — Data Analyst & Assistant Manager (2023–2025)</b></summary>
+<summary><b>📊 Data Analyst & Assistant Manager (2023–2025)</b></summary>
 
 - Managed logistics, financial tracking, and administrative operations
 - Automated business processes & data workflows using Python
@@ -156,7 +157,7 @@ drwxr-xr-x  Sentiment-Analysis
 </details>
 
 <details>
-<summary><b>💻 Innopolis University — IT Project Experience (2022–2023)</b></summary>
+<summary><b>💻 IT Project Experience (2022–2023)</b></summary>
 
 - Database design, structure, programming, and management
 - Developed IT products using Flutter Framework & agile project management
@@ -165,16 +166,15 @@ drwxr-xr-x  Sentiment-Analysis
 </details>
 
 <details>
-<summary><b>🎓 Digital Talent Scholarship — Big Data & Analytics (2021–2023)</b></summary>
+<summary><b>🎓 Big Data & Analytics Program (2021–2023)</b></summary>
 
-- Ministry of Communication and Information Technology RI
 - Python (basic to intermediate), Java Programming, Data Analysis
 - Storytelling with Data & Data Engineering fundamentals
 
 </details>
 
 <details>
-<summary><b>🌍 Asosiasi Pelajar Banua Internasional — Founder (2020–Present)</b></summary>
+<summary><b>🌍 Community Founder & Initiator (2020–Present)</b></summary>
 
 - Founded and led a global non-political student organization
 - Cross-country mentoring, international webinars, and digital outreach
@@ -186,35 +186,20 @@ drwxr-xr-x  Sentiment-Analysis
 ## ◈ RESEARCH
 
 ```bash
-abdurrahman@abdurrkhmn:~# cat education.txt
+abdurrahman@abdurrkhmn:~# cat research.txt
 
-University : Kazan Federal University (KFU)
-Degree     : Bachelor of Economics
-Location   : Kazan, Republic of Tatarstan, Russia
-Period     : 2019 - 2023
-
-Scholarship:
-[+] Russian Government Scholarship (2018–2023)
-
-Thesis:
-State Regulation of the Software Market
-in the Context of Import Substitution
-Between Russia and Indonesia
-(Advised by Assoc. Prof. Svechnikov K.L.)
+Focus Areas:
+[+] Quantitative Economics
+[+] Digital Economy & Public Policy
+[+] Software Market Regulation
+[+] Data Analytics & Workflow Automation
 ```
 
 **Selected Publications**
 
-- ⚖️ *The Relationship of Ethics and Interests: A Philosophical Study of Political Law and Economics* (2025, Dame Journal of Law)
-- 🏛️ *The Relations of Politics, Law, and Economics in a Social Philosophy Perspective* (2025, SALAM Journal)
-- 📘 *Indonesia Emas Berkelanjutan 2045* (2021, PPI Dunia / LIPI-BRIN recognized)
-- 🇷🇺 *Политика Уполномоченного По Правам Человека На Государственной Службе В Республике Татарстан, Россия* (2021, Jurnal Cita Hukum)
-
-<div align="center">
-
-**6+ Publications · 3 Countries · 6 Languages**
-
-</div>
+- ⚖️ *The Relationship of Ethics and Interests: A Philosophical Study of Political Law and Economics* (2025)
+- 🏛️ *The Relations of Politics, Law, and Economics in a Social Philosophy Perspective* (2025)
+- 📘 *Indonesia Emas Berkelanjutan 2045* (2021)
 
 ---
 
@@ -244,20 +229,17 @@ Between Russia and Indonesia
 abdurrahman@abdurrkhmn:~# ping collaboration
 
 [+] Open for Data Analytics, Research & IT Collaborations
-[+] Looking for interesting projects...
-[+] Ready for collaboration...
+[+] Contact via portfolio form only
+[+] Sensitive contact data: withheld
 ```
 
 <div align="center">
 
 <a href="https://abdurrakhman.my.id/">
-<img src="https://img.shields.io/badge/Website-abdurrakhman.my.id-00FF41?style=for-the-badge&logo=google-chrome&logoColor=black" />
+<img src="https://img.shields.io/badge/🌐_CONTACT_FORM-00FF41?style=for-the-badge&logoColor=black" />
 </a>
 <a href="https://github.com/abdurrkhmn">
 <img src="https://img.shields.io/badge/GitHub-abdurrkhmn-0d1117?style=for-the-badge&logo=github&logoColor=00FF41" />
-</a>
-<a href="mailto:abdurrakhman@mail.com">
-<img src="https://img.shields.io/badge/Email-abdurrakhman@mail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=00FF41" />
 </a>
 
 <br/><br/>
